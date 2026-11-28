@@ -1,0 +1,29 @@
+1795814656907	geckodriver	INFO	Listening on 127.0.0.1:54070
+1795814660012	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileDFvnRo"
+Dynamically enable window occlusion 0
+1795814661377	Marionette	INFO	Marionette enabled
+1795814661671	Marionette	INFO	Listening on port 54077
+WebDriver BiDi listening on ws://127.0.0.1:54078
+Read port: 54077
+Read port: 54077
+1795814663635	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795814678367	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795814683566	Marionette	INFO	Stopped listening on port 54077
+JavaScript warning: http://localhost:3000/main.js, line 2075: Script terminated by timeout at:
+G1@http://localhost:3000/main.js:2075:15282
+y4/J</<@http://localhost:3000/main.js:2075:11278
+y4/J<@http://localhost:3000/main.js:2075:11151
+invoke@http://localhost:3000/polyfills.js:1:6880
+runGuarded@http://localhost:3000/polyfills.js:1:1893
+ht/wrap/<@http://localhost:3000/polyfills.js:1:1672
+
+console.warn: AboutNewTabResourceMapping: "updateAddonStateDeferredTask cancelled on application shutdown"

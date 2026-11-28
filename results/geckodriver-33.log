@@ -1,0 +1,92 @@
+1795816505691	geckodriver	INFO	Listening on 127.0.0.1:54871
+1795816508756	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofilecNH6BZ"
+Dynamically enable window occlusion 0
+1795816510325	Marionette	INFO	Marionette enabled
+1795816510917	Marionette	INFO	Listening on port 54878
+WebDriver BiDi listening on ws://127.0.0.1:54879
+Read port: 54878
+1795816512205	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795816528151	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816528363	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816528571	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816528777	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816530448	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816530654	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816530861	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816531066	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816531272	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816531478	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816531685	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816531892	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816532104	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816532312	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816532518	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816532724	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816532931	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816533139	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816533351	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816533558	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816533796	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816534003	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816534212	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816534420	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816534627	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816534835	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816535043	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816535250	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816535458	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816535666	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816535875	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816536090	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816536307	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816536514	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816536728	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816536935	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816537842	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+1795816538069	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1795816538284	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816538502	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816538729	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816538936	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816539164	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816539376	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816539590	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816539798	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816540003	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816540214	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816540438	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816540653	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816540859	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816541067	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816541278	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1795816541739	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816542021	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816542228	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816542437	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816542647	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816542855	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816543062	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816543270	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816543477	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816543684	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816543890	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816544096	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816544303	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816545376	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795816545957	Marionette	INFO	Stopped listening on port 54878
+console.error: AboutNewTabResourceMapping: "train-hop add-on install failure: Error: Unexpected download cancelled while downloading xpi from https://archive.mozilla.org/pub/system-addons/newtab/newtab-162.1.0-build2/newtab.xpi"
+console.error: (new Error("IndexedDB: main/content-classifier-lists getLastModified() IndexedDB:  execute() The application is shutting down", "resource://services-settings/IDBHelpers.sys.mjs", 16))

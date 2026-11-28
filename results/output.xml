@@ -1,114 +1,1495 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.15.2 on win32)" generated="2026-11-27T02:59:22.042827" rpa="false" schemaversion="5">
-<suite id="s1" name="Premier Test" source="C:\Users\Anne\Documents\juiceshop-tests\tests\premier_test.robot">
-<test id="s1-t1" name="Ouvrir Juice Shop" line="9">
+<robot generator="Robot 7.5.1 (Python 3.15.2 on win32)" generated="2026-11-28T00:41:26.252373" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Anne\Documents\juiceshop-tests\tests">
+<suite id="s1-s1" name="01 Smoke" source="C:\Users\Anne\Documents\juiceshop-tests\tests\01_smoke.robot">
+<test id="s1-s1-t1" name="TC-AUT-02 Inscription avec informations valides" line="6">
+<kw name="Ouvrir Juice Shop" owner="common">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-27T02:59:23.473655" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000'.</msg>
-<arg>${URL}</arg>
+<msg time="2026-11-28T00:41:28.093354" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/register'.</msg>
+<arg>${URL}/#/${chemin}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-27T02:59:23.472828" elapsed="59.837977"/>
+<status status="PASS" start="2026-11-28T00:41:28.092302" elapsed="19.791092"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-27T03:00:23.316744" elapsed="0.012218"/>
+<status status="PASS" start="2026-11-28T00:41:47.884070" elapsed="0.006359"/>
 </kw>
-<kw name="Sleep" owner="BuiltIn">
-<msg time="2026-11-27T03:00:26.338397" level="INFO">Slept 3 seconds.</msg>
-<arg>3s</arg>
-<doc>Pauses execution for the given time.</doc>
-<status status="PASS" start="2026-11-27T03:00:23.335669" elapsed="3.002993"/>
-</kw>
-<kw name="Get Title" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:00:26.351233" level="INFO">${titre} = OWASP Juice Shop</msg>
-<var>${titre}</var>
-<doc>Returns the title of the current page.</doc>
-<status status="PASS" start="2026-11-27T03:00:26.346000" elapsed="0.005357"/>
-</kw>
-<kw name="Should Contain" owner="BuiltIn">
-<arg>${titre}</arg>
-<arg>OWASP</arg>
-<doc>Fails if the `container` does not contain the `item` one or more times.</doc>
-<status status="PASS" start="2026-11-27T03:00:26.354300" elapsed="0.001616"/>
-</kw>
-<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-27T03:00:26.360068" elapsed="5.305990"/>
-</kw>
-<status status="PASS" start="2026-11-27T02:59:23.469006" elapsed="68.201746"/>
-</test>
-<test id="s1-t2" name="Connexion avec mauvais mot de passe" line="17">
-<kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:00:31.681378" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/login'.</msg>
-<arg>${URL}/#/login</arg>
-<arg>${BROWSER}</arg>
-<doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-27T03:00:31.680601" elapsed="54.102992"/>
-</kw>
-<kw name="Maximize Browser Window" owner="SeleniumLibrary">
-<doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-27T03:01:25.829498" elapsed="0.005275"/>
-</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>css:button[aria-label="Close Welcome Banner"]</arg>
 <arg>10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-11-27T03:01:25.866699" elapsed="0.640595"/>
+<status status="PASS" start="2026-11-28T00:41:47.893759" elapsed="0.528285"/>
 </kw>
+<msg time="2026-11-28T00:41:48.422431" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:41:47.892293" elapsed="0.530252"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:01:26.543670" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<msg time="2026-11-28T00:41:48.423847" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
 <arg>css:button[aria-label="Close Welcome Banner"]</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T03:01:26.543019" elapsed="0.589463"/>
+<status status="PASS" start="2026-11-28T00:41:48.423289" elapsed="0.176182"/>
 </kw>
+<status status="PASS" start="2026-11-28T00:41:48.422866" elapsed="0.176818"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:41:48.422786" elapsed="0.177076"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:41:48.601535" elapsed="0.222884"/>
+</kw>
+<msg time="2026-11-28T00:41:48.824823" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:41:48.600263" elapsed="0.224664"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:01:27.139364" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<msg time="2026-11-28T00:41:48.826770" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
 <arg>css:a[aria-label="dismiss cookie message"]</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T03:01:27.138678" elapsed="0.607224"/>
+<status status="PASS" start="2026-11-28T00:41:48.825941" elapsed="0.083194"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:41:48.825352" elapsed="0.084082"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:41:48.825256" elapsed="0.084342"/>
+</if>
+<status status="PASS" start="2026-11-28T00:41:47.891382" elapsed="1.018446"/>
+</kw>
+<arg>register</arg>
+<status status="PASS" start="2026-11-28T00:41:28.089965" elapsed="20.820370"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:01:27.761396" level="INFO">Typing text 'test@test.com' into text field 'id:email'.</msg>
+<msg time="2026-11-28T00:41:48.917930" level="INFO">Typing text 'testeur1@example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:41:48.915773" elapsed="0.528423"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:49.446369" level="INFO">Typing password into text field 'id:passwordControl'.</msg>
+<msg time="2026-11-28T00:41:49.603972" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:passwordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:41:49.445444" elapsed="0.495731"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:49.944941" level="INFO">Typing password into text field 'id:repeatPasswordControl'.</msg>
+<msg time="2026-11-28T00:41:50.108952" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:repeatPasswordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:41:49.944203" elapsed="0.534507"/>
+</kw>
+<kw name="Choisir Question Securite" owner="common">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:securityQuestionControl</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:41:50.482530" elapsed="0.185821"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:50.671018" level="INFO">Executing JavaScript:
+document.getElementById('securityQuestionControl').click()
+Without any arguments.</msg>
+<arg>document.getElementById('securityQuestionControl').click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-11-28T00:41:50.670159" elapsed="0.146997"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-option</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:41:50.817691" elapsed="0.040897"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:50.859640" level="INFO">Clicking element 'xpath:(//mat-option)[1]'.</msg>
+<arg>xpath:(//mat-option)[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:41:50.859094" elapsed="0.126222"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:41:50.480878" elapsed="0.505032"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:50.989862" level="INFO">Typing text 'Bleu' into text field 'id:securityAnswerControl'.</msg>
+<arg>id:securityAnswerControl</arg>
+<arg>${REPONSE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:41:50.988733" elapsed="0.255157"/>
+</kw>
+<kw name="Cliquer Sans Blocage" owner="common">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id:${id}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-11-28T00:41:51.245569" elapsed="0.070168"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:41:51.317524" level="INFO">Executing JavaScript:
+document.getElementById('registerButton').click()
+Without any arguments.</msg>
+<arg>document.getElementById('${id}').click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-11-28T00:41:51.316677" elapsed="0.057193"/>
+</kw>
+<arg>registerButton</arg>
+<status status="PASS" start="2026-11-28T00:41:51.244886" elapsed="0.129362"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:loginButton</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:41:51.375657" elapsed="2.540386"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:41:53.919038" elapsed="6.186661"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:41:28.088205" elapsed="32.018400"/>
+</test>
+<test id="s1-s1-t2" name="TC-AUT-01 Connexion avec identifiants valides" line="16">
+<kw name="Se Connecter" owner="common">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:00.112286" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/login'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:42:00.111835" elapsed="18.943669"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.056022" elapsed="0.017119"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.077428" elapsed="0.516584"/>
+</kw>
+<msg time="2026-11-28T00:42:19.594382" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.076047" elapsed="0.518428"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:19.595747" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.595178" elapsed="0.278914"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:19.594791" elapsed="0.279514"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:42:19.594706" elapsed="0.279748"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.875783" elapsed="0.039723"/>
+</kw>
+<msg time="2026-11-28T00:42:19.915868" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.874834" elapsed="0.041124"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:19.917555" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:42:19.916895" elapsed="0.077216"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:19.916392" elapsed="0.077932"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:42:19.916316" elapsed="0.078154"/>
+</if>
+<status status="PASS" start="2026-11-28T00:42:19.074606" elapsed="0.920060"/>
+</kw>
+<arg>login</arg>
+<status status="PASS" start="2026-11-28T00:42:00.110596" elapsed="19.884247"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:19.996050" level="INFO">Typing text 'testeur1@example.com' into text field 'id:email'.</msg>
 <arg>id:email</arg>
-<arg>test@test.com</arg>
+<arg>${EMAIL}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T03:01:27.760813" elapsed="0.324832"/>
+<status status="PASS" start="2026-11-28T00:42:19.995317" elapsed="0.548551"/>
 </kw>
-<kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:01:28.093198" level="INFO">Typing text 'mauvaisMDP' into text field 'id:password'.</msg>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:20.546630" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T00:42:20.921990" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>id:password</arg>
-<arg>mauvaisMDP</arg>
-<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T03:01:28.092459" elapsed="0.261022"/>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:42:20.545345" elapsed="0.669636"/>
 </kw>
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-11-27T03:01:28.354664" level="INFO">Clicking button 'id:loginButton'.</msg>
+<msg time="2026-11-28T00:42:21.216131" level="INFO">Clicking button 'id:loginButton'.</msg>
 <arg>id:loginButton</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-27T03:01:28.354134" elapsed="0.192198"/>
+<status status="PASS" start="2026-11-28T00:42:21.215516" elapsed="0.401300"/>
+</kw>
+<kw name="Wait Until Location Does Not Contain" owner="SeleniumLibrary">
+<arg>/login</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL does not contains ``location``.</doc>
+<status status="PASS" start="2026-11-28T00:42:21.617279" elapsed="0.854500"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:00.109970" elapsed="22.362385"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:22.499586" level="INFO">${adresse} = http://localhost:3000/#/search</msg>
+<var>${adresse}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2026-11-28T00:42:22.474223" elapsed="0.025562"/>
+</kw>
+<kw name="Should Not Contain" owner="BuiltIn">
+<arg>${adresse}</arg>
+<arg>/login</arg>
+<doc>Fails if the `container` contains the `item`.</doc>
+<status status="PASS" start="2026-11-28T00:42:22.503558" elapsed="0.002660"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:42:22.509490" elapsed="5.468183"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:00.108524" elapsed="27.869676"/>
+</test>
+<test id="s1-s1-t3" name="TC-PRD-01 Affichage du catalogue a l'accueil" line="20">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:27.982487" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:42:27.982051" elapsed="18.702421"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:42:46.685037" elapsed="0.005601"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:42:46.694124" elapsed="0.519604"/>
+</kw>
+<msg time="2026-11-28T00:42:47.214300" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:42:46.692834" elapsed="0.521575"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:47.216630" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:42:47.215734" elapsed="0.245442"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:47.215122" elapsed="0.246370"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:42:47.215009" elapsed="0.246843"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:42:47.463463" elapsed="0.053739"/>
+</kw>
+<msg time="2026-11-28T00:42:47.517690" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:42:47.462354" elapsed="0.055482"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:47.519544" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:42:47.518902" elapsed="0.089749"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:47.518261" elapsed="0.090610"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:42:47.518152" elapsed="0.090859"/>
+</if>
+<status status="PASS" start="2026-11-28T00:42:46.691917" elapsed="0.917247"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:27.980964" elapsed="19.628362"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-card</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:42:47.610049" elapsed="0.636218"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:48.293886" level="INFO">Current page contains element 'css:button[aria-label="Add to Basket"]'.</msg>
+<arg>css:button[aria-label="Add to Basket"]</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-11-28T00:42:48.269471" elapsed="0.024661"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:42:48.332510" elapsed="2.950369"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:27.979724" elapsed="23.303613"/>
+</test>
+<test id="s1-s1-t4" name="TC-PAN-01 Ajout d'un produit au panier" line="25">
+<kw name="Se Connecter" owner="common">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:42:51.290138" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/login'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:42:51.287551" elapsed="18.453680"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:43:09.741757" elapsed="0.014388"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:09.759076" elapsed="1.472175"/>
+</kw>
+<msg time="2026-11-28T00:43:11.232332" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:43:09.757624" elapsed="1.474940"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:11.235854" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:11.233945" elapsed="0.534774"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:43:11.233105" elapsed="0.535875"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:43:11.232980" elapsed="0.536202"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:11.771180" elapsed="0.069347"/>
+</kw>
+<msg time="2026-11-28T00:43:11.840926" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:43:11.769598" elapsed="0.071424"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:11.842476" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:11.841926" elapsed="0.094293"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:43:11.841370" elapsed="0.095080"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:43:11.841263" elapsed="0.095375"/>
+</if>
+<status status="PASS" start="2026-11-28T00:43:09.756885" elapsed="2.179925"/>
+</kw>
+<arg>login</arg>
+<status status="PASS" start="2026-11-28T00:42:51.286378" elapsed="20.650623"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:11.938178" level="INFO">Typing text 'testeur1@example.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:11.937433" elapsed="0.420319"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:12.359105" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T00:43:12.477210" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:12.358279" elapsed="0.224217"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:12.583608" level="INFO">Clicking button 'id:loginButton'.</msg>
+<arg>id:loginButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:12.583020" elapsed="0.198468"/>
+</kw>
+<kw name="Wait Until Location Does Not Contain" owner="SeleniumLibrary">
+<arg>/login</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL does not contains ``location``.</doc>
+<status status="PASS" start="2026-11-28T00:43:12.781996" elapsed="0.428373"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:51.285681" elapsed="21.925039"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:13.212236" level="INFO">Opening url 'http://localhost:3000/#/search'</msg>
+<arg>${URL}/#/search</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:43:13.211594" elapsed="0.008029"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Add to Basket"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:13.221794" elapsed="1.051202"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:14.278505" level="INFO">Clicking button 'css:button[aria-label="Add to Basket"]'.</msg>
+<arg>css:button[aria-label="Add to Basket"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:14.277782" elapsed="0.495904"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:14.775851" level="INFO">Opening url 'http://localhost:3000/#/basket'</msg>
+<arg>${URL}/#/basket</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:43:14.775296" elapsed="0.063420"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-card</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:14.857605" elapsed="0.159925"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:43:15.019408" elapsed="4.102917"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:42:51.284585" elapsed="27.838382"/>
+</test>
+<status status="PASS" start="2026-11-28T00:41:26.411390" elapsed="112.713511"/>
+</suite>
+<suite id="s1-s2" name="02 Authentification" source="C:\Users\Anne\Documents\juiceshop-tests\tests\02_authentification.robot">
+<test id="s1-s2-t1" name="TC-AUT-03 Connexion refusee avec mauvais mot de passe" line="6">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:19.141788" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/login'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:43:19.141294" elapsed="18.245889"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:43:37.387836" elapsed="0.016409"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:37.408229" elapsed="1.240568"/>
+</kw>
+<msg time="2026-11-28T00:43:38.649120" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:43:37.406286" elapsed="1.242914"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:38.650252" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:38.649791" elapsed="0.119026"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:43:38.649463" elapsed="0.119676"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:43:38.649399" elapsed="0.119982"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:43:38.772249" elapsed="0.054663"/>
+</kw>
+<msg time="2026-11-28T00:43:38.827316" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:43:38.769760" elapsed="0.057632"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:38.828513" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:38.828014" elapsed="0.071780"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:43:38.827622" elapsed="0.072361"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:43:38.827561" elapsed="0.072540"/>
+</if>
+<status status="PASS" start="2026-11-28T00:43:37.405432" elapsed="1.494801"/>
+</kw>
+<arg>login</arg>
+<status status="PASS" start="2026-11-28T00:43:19.139828" elapsed="19.760545"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:38.903525" level="INFO">Typing text 'testeur1@example.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:38.902390" elapsed="0.751308"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:39.655725" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T00:43:39.760021" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>MauvaisMdp1</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:39.655003" elapsed="0.272882"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:39.949006" level="INFO">Clicking button 'id:loginButton'.</msg>
+<arg>id:loginButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:43:39.948198" elapsed="0.229668"/>
 </kw>
 <kw name="Wait Until Page Contains" owner="SeleniumLibrary">
 <arg>Invalid email or password</arg>
 <arg>10s</arg>
 <doc>Waits until ``text`` appears on the current page.</doc>
-<status status="PASS" start="2026-11-27T03:01:28.550506" elapsed="0.429266"/>
+<status status="PASS" start="2026-11-28T00:43:40.181706" elapsed="0.488557"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-27T03:01:28.981548" elapsed="7.220457"/>
+<status status="PASS" start="2026-11-28T00:43:40.676487" elapsed="7.681217"/>
 </kw>
-<status status="PASS" start="2026-11-27T03:00:31.674906" elapsed="64.527703"/>
+<status status="PASS" start="2026-11-28T00:43:19.138529" elapsed="29.219897"/>
 </test>
-<status status="PASS" start="2026-11-27T02:59:22.048580" elapsed="134.156438"/>
+<test id="s1-s2-t2" name="TC-AUT-04 Connexion refusee avec e-mail inexistant" line="13">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:43:48.365212" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/login'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:43:48.364557" elapsed="19.166514"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:44:07.531675" elapsed="0.013907"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:44:07.550705" elapsed="0.434420"/>
+</kw>
+<msg time="2026-11-28T00:44:07.986635" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:44:07.549276" elapsed="0.437459"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:07.988679" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:44:07.987724" elapsed="0.393482"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:44:07.987215" elapsed="0.394325"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:44:07.987131" elapsed="0.394606"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:44:08.383591" elapsed="0.070036"/>
+</kw>
+<msg time="2026-11-28T00:44:08.453996" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:44:08.382269" elapsed="0.071820"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:08.456013" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:44:08.455338" elapsed="0.089213"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:44:08.454389" elapsed="0.090378"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:44:08.454320" elapsed="0.090721"/>
+</if>
+<status status="PASS" start="2026-11-28T00:44:07.548143" elapsed="0.997200"/>
+</kw>
+<arg>login</arg>
+<status status="PASS" start="2026-11-28T00:43:48.362602" elapsed="20.183037"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:08.551249" level="INFO">Typing text 'inconnu999@example.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>inconnu999@example.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:44:08.548958" elapsed="0.717870"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:09.270095" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-11-28T00:44:09.496490" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:44:09.269054" elapsed="0.420096"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:09.693105" level="INFO">Clicking button 'id:loginButton'.</msg>
+<arg>id:loginButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:44:09.691767" elapsed="0.670105"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Invalid email or password</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-11-28T00:44:10.384514" elapsed="1.029590"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:44:11.444287" elapsed="6.475579"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:43:48.360622" elapsed="29.559949"/>
+</test>
+<test id="s1-s2-t3" name="TC-AUT-07 Inscription avec e-mail invalide" line="20">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:44:17.927429" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/register'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:44:17.926540" elapsed="63.819130"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:45:21.746176" elapsed="0.006196"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:45:21.762682" elapsed="1.231233"/>
+</kw>
+<msg time="2026-11-28T00:45:22.994394" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:45:21.760609" elapsed="1.233886"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:22.996500" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:22.995287" elapsed="0.374543"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:22.994836" elapsed="0.378581"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:45:22.994755" elapsed="0.379368"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:45:23.376944" elapsed="0.254726"/>
+</kw>
+<msg time="2026-11-28T00:45:23.632192" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:45:23.375331" elapsed="0.256961"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:23.633849" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:23.633224" elapsed="0.117824"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:23.632632" elapsed="0.118636"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:45:23.632558" elapsed="0.118850"/>
+</if>
+<status status="PASS" start="2026-11-28T00:45:21.757865" elapsed="1.993691"/>
+</kw>
+<arg>register</arg>
+<status status="PASS" start="2026-11-28T00:44:17.924308" elapsed="65.827417"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:23.753348" level="INFO">Typing password into text field 'id:passwordControl'.</msg>
+<msg time="2026-11-28T00:45:23.977374" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:passwordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:23.752559" elapsed="0.664181"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:24.420625" level="INFO">Typing password into text field 'id:repeatPasswordControl'.</msg>
+<msg time="2026-11-28T00:45:24.846339" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:repeatPasswordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:24.419787" elapsed="1.016238"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:25.441338" level="INFO">Typing text 'testeur1example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:25.440108" elapsed="0.413212"/>
+</kw>
+<kw name="Element Should Be Disabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:25.853803" elapsed="0.143041"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:emailControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:25.997343" elapsed="0.052895"/>
+</kw>
+<var name="${mail}">testeur1example.com</var>
+<status status="PASS" start="2026-11-28T00:45:25.437730" elapsed="0.612700"/>
+</iter>
+<iter>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:26.052432" level="INFO">Typing text 'testeur1@' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:26.051245" elapsed="0.645955"/>
+</kw>
+<kw name="Element Should Be Disabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:26.697802" elapsed="0.121814"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:emailControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:26.820066" elapsed="0.119060"/>
+</kw>
+<var name="${mail}">testeur1@</var>
+<status status="PASS" start="2026-11-28T00:45:26.050899" elapsed="0.888459"/>
+</iter>
+<iter>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:26.941013" level="INFO">Typing text '@example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:26.940294" elapsed="0.435864"/>
+</kw>
+<kw name="Element Should Be Disabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:27.376547" elapsed="0.104143"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:emailControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:27.481175" elapsed="0.227892"/>
+</kw>
+<var name="${mail}">@example.com</var>
+<status status="PASS" start="2026-11-28T00:45:26.939891" elapsed="0.769621"/>
+</iter>
+<iter>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:27.712372" level="INFO">Typing text 'testeur 1@example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:27.711454" elapsed="0.524633"/>
+</kw>
+<kw name="Element Should Be Disabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:28.236508" elapsed="0.045149"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:emailControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:28.282173" elapsed="0.034944"/>
+</kw>
+<var name="${mail}">testeur 1@example.com</var>
+<status status="PASS" start="2026-11-28T00:45:27.710816" elapsed="0.606524"/>
+</iter>
+<var>${mail}</var>
+<value>testeur1example.com</value>
+<value>testeur1@</value>
+<value>@example.com</value>
+<value>testeur 1@example.com</value>
+<status status="PASS" start="2026-11-28T00:45:25.437068" elapsed="2.880457"/>
+</for>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:45:28.319430" elapsed="4.006768"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:44:17.922134" elapsed="74.404991"/>
+</test>
+<test id="s1-s2-t4" name="TC-AUT-05 Mot de passe limite basse 4 et 5 caracteres" line="29">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:32.333182" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/register'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:45:32.332533" elapsed="18.170217"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.503250" elapsed="0.009164"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.519200" elapsed="0.118395"/>
+</kw>
+<msg time="2026-11-28T00:45:50.637980" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.518102" elapsed="0.119976"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:50.639404" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.638789" elapsed="0.174139"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:50.638385" elapsed="0.174747"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:45:50.638313" elapsed="0.175019"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.814810" elapsed="0.087424"/>
+</kw>
+<msg time="2026-11-28T00:45:50.903300" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.813742" elapsed="0.089710"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:50.905053" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.904289" elapsed="0.090514"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:50.903778" elapsed="0.091228"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:45:50.903703" elapsed="0.091438"/>
+</if>
+<status status="PASS" start="2026-11-28T00:45:50.517201" elapsed="0.478182"/>
+</kw>
+<arg>register</arg>
+<status status="PASS" start="2026-11-28T00:45:32.330854" elapsed="18.664691"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:50.996976" level="INFO">Typing text 'limite5@example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>limite5@example.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:50.996326" elapsed="0.585462"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:51.589435" level="INFO">Typing password into text field 'id:passwordControl'.</msg>
+<msg time="2026-11-28T00:45:51.930616" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:passwordControl</arg>
+<arg>Ab1!</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:51.588413" elapsed="0.543832"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:52.134378" level="INFO">Typing password into text field 'id:repeatPasswordControl'.</msg>
+<msg time="2026-11-28T00:45:52.252757" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:repeatPasswordControl</arg>
+<arg>Ab1!</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:52.133308" elapsed="0.299369"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:52.439599" level="INFO">Clicking element 'css:mat-select'.</msg>
+<arg>css:mat-select</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:52.438947" elapsed="0.253867"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-option</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:45:52.696492" elapsed="0.076623"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:52.774371" level="INFO">Clicking element 'xpath:(//mat-option)[1]'.</msg>
+<arg>xpath:(//mat-option)[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:52.773865" elapsed="0.114794"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:52.890247" level="INFO">Typing text 'Bleu' into text field 'id:securityAnswerControl'.</msg>
+<arg>id:securityAnswerControl</arg>
+<arg>${REPONSE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:52.889623" elapsed="0.168122"/>
+</kw>
+<kw name="Element Should Be Disabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is disabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.058637" elapsed="0.018546"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:passwordControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.086904" elapsed="0.237632"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:repeatPasswordControl</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.338828" elapsed="0.168086"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:53.538897" level="INFO">Typing password into text field 'id:passwordControl'.</msg>
+<msg time="2026-11-28T00:45:53.605034" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:passwordControl</arg>
+<arg>Ab1!x</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.538272" elapsed="0.228681"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:53.770014" level="INFO">Typing password into text field 'id:repeatPasswordControl'.</msg>
+<msg time="2026-11-28T00:45:53.875204" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:repeatPasswordControl</arg>
+<arg>Ab1!x</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.768761" elapsed="0.203090"/>
+</kw>
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-11-28T00:45:53.976361" elapsed="0.077421"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:45:54.055308" elapsed="2.414838"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:32.329095" elapsed="24.141614"/>
+</test>
+<test id="s1-s2-t5" name="TC-AUT-08 Inscription avec e-mail deja utilise" line="46">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:45:56.474970" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/register'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:45:56.474565" elapsed="18.170093"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:46:14.645163" elapsed="0.013246"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:14.662128" elapsed="0.325239"/>
+</kw>
+<msg time="2026-11-28T00:46:14.987733" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:46:14.661071" elapsed="0.326759"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:14.989470" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:14.988862" elapsed="0.204717"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:14.988127" elapsed="0.205704"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:46:14.988057" elapsed="0.205929"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:15.195539" elapsed="0.730752"/>
+</kw>
+<msg time="2026-11-28T00:46:15.927106" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:46:15.194425" elapsed="0.732791"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:15.928858" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:15.928043" elapsed="0.131417"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:15.927546" elapsed="0.132278"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:46:15.927477" elapsed="0.132484"/>
+</if>
+<status status="PASS" start="2026-11-28T00:46:14.660007" elapsed="1.400115"/>
+</kw>
+<arg>register</arg>
+<status status="PASS" start="2026-11-28T00:45:56.473472" elapsed="19.586835"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:16.172100" level="INFO">Element 'css:.mat-mdc-snack-bar-label' is displayed.</msg>
+<arg>css:.mat-mdc-snack-bar-label</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:16.063010" elapsed="0.112435"/>
+</kw>
+<msg time="2026-11-28T00:46:16.177111" level="INFO">${snack_visible} = True</msg>
+<var>${snack_visible}</var>
+<arg>Element Should Be Visible</arg>
+<arg>css:.mat-mdc-snack-bar-label</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:46:16.061311" elapsed="0.115912"/>
+</kw>
+<if>
+<branch type="IF" condition="${snack_visible}">
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>css:.mat-mdc-snack-bar-label</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:16.209003" elapsed="4.661906"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:16.208536" elapsed="4.662574"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:46:16.208434" elapsed="4.662798"/>
+</if>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:20.873100" level="INFO">Typing text 'testeur1@example.com' into text field 'id:emailControl'.</msg>
+<arg>id:emailControl</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:20.871959" elapsed="0.351284"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:21.224828" level="INFO">Typing password into text field 'id:passwordControl'.</msg>
+<msg time="2026-11-28T00:46:21.295169" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:passwordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.224202" elapsed="0.200314"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:21.425793" level="INFO">Typing password into text field 'id:repeatPasswordControl'.</msg>
+<msg time="2026-11-28T00:46:21.543863" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:repeatPasswordControl</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.425221" elapsed="0.284340"/>
+</kw>
+<kw name="Choisir Question Securite" owner="common">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:securityQuestionControl</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.711558" elapsed="0.038933"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:21.751999" level="INFO">Executing JavaScript:
+document.getElementById('securityQuestionControl').click()
+Without any arguments.</msg>
+<arg>document.getElementById('securityQuestionControl').click()</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.751416" elapsed="0.060077"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-option</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.811880" elapsed="0.028486"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:21.841491" level="INFO">Clicking element 'xpath:(//mat-option)[1]'.</msg>
+<arg>xpath:(//mat-option)[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.840992" elapsed="0.106799"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:21.710780" elapsed="0.237233"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:21.949700" level="INFO">Typing text 'Bleu' into text field 'id:securityAnswerControl'.</msg>
+<arg>id:securityAnswerControl</arg>
+<arg>${REPONSE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:21.948842" elapsed="0.214135"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>id:registerButton</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-11-28T00:46:22.163631" elapsed="0.207570"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>css:.mat-mdc-snack-bar-label</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:22.518234" elapsed="0.007968"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:22.579254" level="INFO">Clicking button 'id:registerButton'.</msg>
+<arg>id:registerButton</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:22.578396" elapsed="0.235135"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Email must be unique</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-11-28T00:46:22.818440" elapsed="0.220120"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:46:23.039680" elapsed="3.592315"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:45:56.472266" elapsed="30.160159"/>
+</test>
+<status status="PASS" start="2026-11-28T00:43:19.126976" elapsed="187.506771"/>
+</suite>
+<suite id="s1-s3" name="03 Recherche" source="C:\Users\Anne\Documents\juiceshop-tests\tests\03_recherche.robot">
+<test id="s1-s3-t1" name="TC-PRD-02 Recherche avec un mot present" line="6">
+<kw name="Ouvrir Juice Shop" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:26.644631" level="INFO">Opening browser 'firefox' to base url 'http://localhost:3000/#/search?q=apple'.</msg>
+<arg>${URL}/#/${chemin}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:46:26.643928" elapsed="24.330461"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:46:50.975584" elapsed="0.008388"/>
+</kw>
+<kw name="Fermer Les Bannieres" owner="common">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:50.990062" elapsed="2.238936"/>
+</kw>
+<msg time="2026-11-28T00:46:53.229338" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:46:50.987188" elapsed="2.242228"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:53.230590" level="INFO">Clicking button 'css:button[aria-label="Close Welcome Banner"]'.</msg>
+<arg>css:button[aria-label="Close Welcome Banner"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.230101" elapsed="0.153335"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:53.229673" elapsed="0.153948"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:46:53.229608" elapsed="0.154114"/>
+</if>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.384654" elapsed="0.047175"/>
+</kw>
+<msg time="2026-11-28T00:46:53.432109" level="INFO">${ok} = True</msg>
+<var>${ok}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.383987" elapsed="0.048186"/>
+</kw>
+<if>
+<branch type="IF" condition="${ok}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:53.433147" level="INFO">Clicking element 'css:a[aria-label="dismiss cookie message"]'.</msg>
+<arg>css:a[aria-label="dismiss cookie message"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.432752" elapsed="0.077178"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:53.432388" elapsed="0.077734"/>
+</branch>
+<status status="PASS" start="2026-11-28T00:46:53.432337" elapsed="0.077885"/>
+</if>
+<status status="PASS" start="2026-11-28T00:46:50.985212" elapsed="2.525116"/>
+</kw>
+<arg>search?q=apple</arg>
+<status status="PASS" start="2026-11-28T00:46:26.642435" elapsed="26.868013"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:mat-card</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.511196" elapsed="0.025006"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:46:53.568160" level="INFO">Current page contains text 'Apple'.</msg>
+<arg>Apple</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.537036" elapsed="0.031354"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-28T00:46:53.569364" elapsed="2.741961"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:26.641291" elapsed="29.670653"/>
+</test>
+<status status="PASS" start="2026-11-28T00:46:26.635657" elapsed="29.677774"/>
+</suite>
+<suite id="s1-s4" name="04 Api" source="C:\Users\Anne\Documents\juiceshop-tests\tests\04_api.robot">
+<test id="s1-s4-t1" name="TC-API-01 Connexion valide par l'API" line="8">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-11-28T00:46:56.487145" level="INFO">${corps} = {'email': 'testeur1@example.com', 'password': 'Test@12345'}</msg>
+<var>${corps}</var>
+<arg>email=testeur1@example.com</arg>
+<arg>password=Test@12345</arg>
+<doc>Creates and returns a dictionary based on the given `items`.</doc>
+<status status="PASS" start="2026-11-28T00:46:56.485549" elapsed="0.001698"/>
+</kw>
+<kw name="POST" owner="RequestsLibrary">
+<msg time="2026-11-28T00:46:58.587417" level="INFO">POST Request : url=http://localhost:3000/rest/user/login 
+ path_url=/rest/user/login 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '59', 'Content-Type': 'application/json'} 
+ body=b'{"email": "testeur1@example.com", "password": "Test@12345"}' 
+ </msg>
+<msg time="2026-11-28T00:46:58.587742" level="INFO">POST Response : url=http://localhost:3000/rest/user/login 
+ status=200, reason=OK 
+ headers={'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'SAMEORIGIN', 'Feature-Policy': "payment 'self'", 'X-Recruiting': '/#/jobs', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '801', 'ETag': 'W/"321-NvH955VeqGyky04ZHGfjtJbw0Vo"', 'Vary': 'Accept-Encoding', 'Date': 'Fri, 27 Nov 2026 23:46:58 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5'} 
+ body={"authentication":{"token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJkYXRhIjp7ImlkIjoyNiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlc3RldXIxQGV4YW1wbGUuY29tIiwicGFzc3dvcmQiOiI1YzQyOGQ4ODc1ZDI5NDg2MDdmM2UzZmUxMzRkNzFiNCIsInJvbGUiOiJjdXN0b21lciIsImRlbHV4ZVRva2VuIjoiIiwibGFzdExvZ2luSXAiOiIwLjAuMC4wIiwicHJvZmlsZUltYWdlIjoiL2Fzc2V0cy9wdWJsaWMvaW1hZ2VzL3VwbG9hZHMvZGVmYXVsdC5zdmciLCJ0b3RwU2VjcmV0IjoiIiwiaXNBY3RpdmUiOnRydWUsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjcgMjM6NDE6NTEuNTM4ICswMDowMCIsInVwZGF0ZWRBdCI6IjIwMjYtMTEtMjcgMjM6NDE6NTEuNTM4ICswMDowMCIsImRlbGV0ZWRBdCI6bnVsbH0sImJpZCI6NiwiaWF0IjoxNzk1ODIzMjE5fQ.KTsDPCZl_evLrmKrVAOgkljbS1WyrEdH27MbcAdfrmBuOJNA97r6_Q9-nxtZtofs-4i4rOF6_Oei8xLuMTHNasGcA4z73pgRuqCnpAr0GR69pQut9ricz0nIUfVaGtWqm4fmORFqTaW2fNGArduMtgJYmrVvdnDmcmL4cZT0uV4","bid":6,"umail":"testeur1@example.com"}} 
+ </msg>
+<msg time="2026-11-28T00:46:58.588041" level="INFO">${rep} = &lt;Response [200]&gt;</msg>
+<var>${rep}</var>
+<arg>${API}/rest/user/login</arg>
+<arg>json=${corps}</arg>
+<doc>Sends a POST request.</doc>
+<status status="PASS" start="2026-11-28T00:46:56.491383" elapsed="2.096722"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>200</arg>
+<arg>${rep}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-11-28T00:46:58.589112" elapsed="0.000740"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${rep.text}</arg>
+<arg>token</arg>
+<doc>Fails if the `container` does not contain the `item` one or more times.</doc>
+<status status="PASS" start="2026-11-28T00:46:58.591024" elapsed="0.001226"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:56.484103" elapsed="2.108996"/>
+</test>
+<test id="s1-s4-t2" name="TC-API-02 Connexion invalide par l'API" line="14">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-11-28T00:46:58.599666" level="INFO">${corps} = {'email': 'testeur1@example.com', 'password': 'MauvaisMdp1'}</msg>
+<var>${corps}</var>
+<arg>email=testeur1@example.com</arg>
+<arg>password=MauvaisMdp1</arg>
+<doc>Creates and returns a dictionary based on the given `items`.</doc>
+<status status="PASS" start="2026-11-28T00:46:58.597454" elapsed="0.002360"/>
+</kw>
+<kw name="POST" owner="RequestsLibrary">
+<msg time="2026-11-28T00:47:00.690414" level="INFO">POST Request : url=http://localhost:3000/rest/user/login 
+ path_url=/rest/user/login 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '60', 'Content-Type': 'application/json'} 
+ body=b'{"email": "testeur1@example.com", "password": "MauvaisMdp1"}' 
+ </msg>
+<msg time="2026-11-28T00:47:00.690958" level="INFO">POST Response : url=http://localhost:3000/rest/user/login 
+ status=401, reason=Unauthorized 
+ headers={'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'SAMEORIGIN', 'Feature-Policy': "payment 'self'", 'X-Recruiting': '/#/jobs', 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': '26', 'ETag': 'W/"1a-ARJvVK+smzAF3QQve2mDSG+3Eus"', 'Vary': 'Accept-Encoding', 'Date': 'Fri, 27 Nov 2026 23:47:00 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5'} 
+ body=Invalid email or password. 
+ </msg>
+<msg time="2026-11-28T00:47:00.691450" level="INFO">${rep} = &lt;Response [401]&gt;</msg>
+<var>${rep}</var>
+<arg>${API}/rest/user/login</arg>
+<arg>json=${corps}</arg>
+<arg>expected_status=anything</arg>
+<doc>Sends a POST request.</doc>
+<status status="PASS" start="2026-11-28T00:46:58.601037" elapsed="2.090547"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>401</arg>
+<arg>${rep}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-11-28T00:47:00.692457" elapsed="0.000421"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:46:58.595297" elapsed="2.098613"/>
+</test>
+<test id="s1-s4-t3" name="TC-API-03 Recherche de produits par l'API" line="19">
+<kw name="GET" owner="RequestsLibrary">
+<msg time="2026-11-28T00:47:02.792569" level="INFO">GET Request : url=http://localhost:3000/rest/products/search?q=apple 
+ path_url=/rest/products/search?q=apple 
+ headers={'User-Agent': 'python-requests/2.34.2', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-11-28T00:47:02.792804" level="INFO">GET Response : url=http://localhost:3000/rest/products/search?q=apple 
+ status=200, reason=OK 
+ headers={'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'SAMEORIGIN', 'Feature-Policy': "payment 'self'", 'X-Recruiting': '/#/jobs', 'Content-Type': 'application/json; charset=utf-8', 'ETag': 'W/"651-OFlLc7RUXAyXxg0EX0+nLlQpV0U"', 'Vary': 'Accept-Encoding', 'Content-Encoding': 'gzip', 'Date': 'Fri, 27 Nov 2026 23:47:02 GMT', 'Connection': 'keep-alive', 'Keep-Alive': 'timeout=5', 'Transfer-Encoding': 'chunked'} 
+ body={"status":"success","data":[{"id":1,"name":"Apple Juice (1000ml)","description":"The all-time classic.","price":1.99,"deluxePrice":0.99,"image":"apple_juice.jpg","alternateImages":[{"file":"apple_juice-1x.avif","format":"image/avif","density":"1x"},{"file":"apple_juice-2x.avif","format":"image/avif","density":"2x"},{"file":"apple_juice-3x.avif","format":"image/avif","density":"3x"}],"createdAt":"2026-11-27 23:38:13.896 +00:00","updatedAt":"2026-11-27 23:38:13.896 +00:00","deletedAt":null},{"id":24,"name":"Apple Pomace","description":"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be &lt;a href=\"/#recycle\"&gt;sent back to us&lt;/a&gt; for recycling.","price":0.89,"deluxePrice":0.89,"image":"apple_pressings.jpg","alternateImages":[{"file":"apple_pressings-1x.avif","format":"image/avif","density":"1x"},{"file":"apple_pressings-2x.avif","format":"image/avif","density":"2x"},{"file":"apple_pressings-3x.avif","format":"image/avif","density":"3x"}],"createdAt":"2026-11-27 23:38:13.941 +00:00","updatedAt":"2026-11-27 23:38:13.941 +00:00","deletedAt":null},{"id":47,"name":"Pineapple Juice (1000ml)","description":"Tropical refreshment from the finest sun-ripened pineapples.","price":2.99,"deluxePrice":2.99,"image":"pineapple_juice.jpg","alternateImages":[{"file":"pineapple_juice-1x.avif","format":"image/avif","density":"1x"},{"file":"pineapple_juice-2x.avif","format":"image/avif","density":"2x"},{"file":"pineapple_juice-3x.avif","format":"image/avif","density":"3x"}],"createdAt":"2026-11-27 23:38:13.961 +00:00","updatedAt":"2026-11-27 23:38:13.961 +00:00","deletedAt":null}]} 
+ </msg>
+<msg time="2026-11-28T00:47:02.793371" level="INFO">${rep} = &lt;Response [200]&gt;</msg>
+<var>${rep}</var>
+<arg>url=${API}/rest/products/search</arg>
+<arg>params=q=apple</arg>
+<doc>Sends a GET request.</doc>
+<status status="PASS" start="2026-11-28T00:47:00.697038" elapsed="2.096406"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>200</arg>
+<arg>${rep}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-11-28T00:47:02.794808" elapsed="0.000708"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${rep.text}</arg>
+<arg>Apple</arg>
+<doc>Fails if the `container` does not contain the `item` one or more times.</doc>
+<status status="PASS" start="2026-11-28T00:47:02.796373" elapsed="0.001066"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:47:00.696016" elapsed="2.102256"/>
+</test>
+<status status="PASS" start="2026-11-28T00:46:56.315322" elapsed="6.485213"/>
+</suite>
+<status status="PASS" start="2026-11-28T00:41:26.256757" elapsed="336.548339"/>
 </suite>
 <statistics>
 <total>
-<stat pass="2" fail="0" skip="0">All Tests</stat>
+<stat pass="13" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Premier Test" id="s1" pass="2" fail="0" skip="0">Premier Test</stat>
+<stat name="Tests" id="s1" pass="13" fail="0" skip="0">Tests</stat>
+<stat name="01 Smoke" id="s1-s1" pass="4" fail="0" skip="0">Tests.01 Smoke</stat>
+<stat name="02 Authentification" id="s1-s2" pass="5" fail="0" skip="0">Tests.02 Authentification</stat>
+<stat name="03 Recherche" id="s1-s3" pass="1" fail="0" skip="0">Tests.03 Recherche</stat>
+<stat name="04 Api" id="s1-s4" pass="3" fail="0" skip="0">Tests.04 Api</stat>
 </suite>
 </statistics>
 <errors>

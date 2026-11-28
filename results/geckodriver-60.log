@@ -1,0 +1,41 @@
+1795821720500	geckodriver	INFO	Listening on 127.0.0.1:56448
+1795821723594	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileJZRVrf"
+Dynamically enable window occlusion 0
+1795821724376	Marionette	INFO	Marionette enabled
+1795821724606	Marionette	INFO	Listening on port 56455
+Read port: 56455
+WebDriver BiDi listening on ws://127.0.0.1:56456
+1795821724793	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795821738022	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795821738235	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795821738443	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1795821743384	Marionette	INFO	Stopped listening on port 56455
+console.error: RSLoader: 
+  Failed to retrieve recipes from Remote Settings
+  Message: Error: Shutdown started
+  Stack:
+    ShutdownStartedError@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:1571:5
+listener@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:741:35
+@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:306:31
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:773:23
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:811:11
+_wait@resource://gre/modules/AsyncShutdown.sys.mjs:941:15
+wait@resource://gre/modules/AsyncShutdown.sys.mjs:922:34
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:573:10
+quit@chrome://remote/content/shared/Browser.sys.mjs:102:22
+quit@chrome://remote/content/marionette/driver.sys.mjs:3096:44
+dispatch@chrome://remote/content/marionette/server.sys.mjs:323:49
+execute@chrome://remote/content/marionette/server.sys.mjs:295:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:268:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:269:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+console.error: "Failed to re-evaluate web push recipes:" (new Error("Shutdown started", "resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs", 1571))

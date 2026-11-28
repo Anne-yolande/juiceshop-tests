@@ -1,0 +1,24 @@
+1795823028585	geckodriver	INFO	Listening on 127.0.0.1:56995
+1795823031688	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileYRwAgs"
+Dynamically enable window occlusion 0
+1795823032502	Marionette	INFO	Marionette enabled
+1795823032757	Marionette	INFO	Listening on port 57002
+WebDriver BiDi listening on ws://127.0.0.1:57003
+Read port: 57002
+1795823033781	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795823047663	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795823050540	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795823051048	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795823051465	Marionette	INFO	Stopped listening on port 57002
+console.error: BackupService: "Failed to measure for resource: miscellaneous" (new NotFoundError("Could not stat `C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileYRwAgs\\SiteSecurityServiceState.bin': file does not exist (NS_ERROR_FILE_NOT_FOUND)", (void 0), 2714))
+console.warn: AboutNewTabResourceMapping: "updateAddonStateDeferredTask cancelled on application shutdown"
+JavaScript error: resource://gre/modules/Sqlite.sys.mjs, line 1226: Error: Connection is not open.

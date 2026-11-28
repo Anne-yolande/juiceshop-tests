@@ -1,0 +1,104 @@
+1795821580167	geckodriver	INFO	Listening on 127.0.0.1:56310
+1795821583233	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofile4xAPUy"
+Dynamically enable window occlusion 0
+1795821584021	Marionette	INFO	Marionette enabled
+1795821584272	Marionette	INFO	Listening on port 56317
+WebDriver BiDi listening on ws://127.0.0.1:56318
+Read port: 56317
+1795821585831	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795821599934	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795821602780	Marionette	INFO	Stopped listening on port 56317
+JavaScript warning: http://localhost:3000/main.js, line 965: Script terminated by timeout at:
+i$1@http://localhost:3000/main.js:965:10463
+s@http://localhost:3000/main.js:965:10785
+d$1@http://localhost:3000/main.js:965:11065
+tokenDecode@http://localhost:3000/main.js:4518:4685
+isAccounting@http://localhost:3000/main.js:4799:7229
+template@http://localhost:3000/main.js:4799:13782
+sb@http://localhost:3000/main.js:2:40973
+JI@http://localhost:3000/main.js:2:46836
+Xu$1@http://localhost:3000/main.js:2:48417
+vb@http://localhost:3000/main.js:2:48233
+tC@http://localhost:3000/main.js:2:48164
+Db@http://localhost:3000/main.js:2:48624
+JI@http://localhost:3000/main.js:2:47196
+Xu$1@http://localhost:3000/main.js:2:48417
+vb@http://localhost:3000/main.js:2:48233
+tC@http://localhost:3000/main.js:2:48164
+Db@http://localhost:3000/main.js:2:48624
+JI@http://localhost:3000/main.js:2:47196
+Xu$1@http://localhost:3000/main.js:2:48417
+XI@http://localhost:3000/main.js:2:46504
+gb@http://localhost:3000/main.js:2:46438
+synchronizeOnce@http://localhost:3000/main.js:4:58226
+synchronize@http://localhost:3000/main.js:4:57912
+tickImpl@http://localhost:3000/main.js:4:57527
+_tick@http://localhost:3000/main.js:4:57387
+init_chunk_RUIMZHO6</initialize/next/<@http://localhost:3000/main.js:4:73568
+invoke@http://localhost:3000/polyfills.js:1:6880
+onInvoke@http://localhost:3000/main.js:2:14040
+invoke@http://localhost:3000/polyfills.js:1:6820
+run@http://localhost:3000/polyfills.js:1:1770
+run@http://localhost:3000/main.js:4:22422
+next@http://localhost:3000/main.js:4:73501
+next@http://localhost:3000/main.js:4:2378
+_next@http://localhost:3000/main.js:4:2100
+next@http://localhost:3000/main.js:4:1823
+init_chunk_RUIMZHO6</next/<@http://localhost:3000/main.js:4:6252
+Sr$1@http://localhost:3000/main.js:1:3342
+next@http://localhost:3000/main.js:4:6093
+emit@http://localhost:3000/main.js:4:20911
+Du$1@http://localhost:3000/main.js:2:13253
+onHasTask@http://localhost:3000/main.js:2:14256
+hasTask@http://localhost:3000/polyfills.js:1:7778
+_updateTaskCount@http://localhost:3000/polyfills.js:1:8105
+_updateTaskCount@http://localhost:3000/polyfills.js:1:3926
+runTask@http://localhost:3000/polyfills.js:1:2614
+$@http://localhost:3000/polyfills.js:1:9578
+
+console.error: RSLoader: 
+  Failed to retrieve recipes from Remote Settings
+  Message: Error: Shutdown started
+  Stack:
+    ShutdownStartedError@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:1571:5
+listener@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:741:35
+@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:306:31
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:773:23
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:811:11
+_wait@resource://gre/modules/AsyncShutdown.sys.mjs:941:15
+wait@resource://gre/modules/AsyncShutdown.sys.mjs:922:34
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:573:10
+quit@chrome://remote/content/shared/Browser.sys.mjs:102:22
+quit@chrome://remote/content/marionette/driver.sys.mjs:3096:44
+dispatch@chrome://remote/content/marionette/server.sys.mjs:323:49
+execute@chrome://remote/content/marionette/server.sys.mjs:295:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:268:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:269:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+console.error: ExperimentAPI: 
+  Failed to enable RemoteSettingsExperimentLoader:
+  Message: Error: Shutdown started
+  Stack:
+    ShutdownStartedError@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:1571:5
+listener@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:741:35
+@resource://nimbus/lib/RemoteSettingsExperimentLoader.sys.mjs:306:31
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:773:23
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:811:11
+_wait@resource://gre/modules/AsyncShutdown.sys.mjs:941:15
+wait@resource://gre/modules/AsyncShutdown.sys.mjs:922:34
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:573:10
+quit@chrome://remote/content/shared/Browser.sys.mjs:102:22
+quit@chrome://remote/content/marionette/driver.sys.mjs:3096:44
+dispatch@chrome://remote/content/marionette/server.sys.mjs:323:49
+execute@chrome://remote/content/marionette/server.sys.mjs:295:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:268:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:269:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+

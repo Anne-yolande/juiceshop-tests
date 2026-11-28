@@ -1,0 +1,42 @@
+1795815115585	geckodriver	INFO	Listening on 127.0.0.1:54266
+1795815118731	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileSg1eaC"
+Dynamically enable window occlusion 0
+1795815119977	Marionette	INFO	Marionette enabled
+1795815120299	Marionette	INFO	Listening on port 54273
+WebDriver BiDi listening on ws://127.0.0.1:54274
+Read port: 54273
+1795815121934	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795815151614	Marionette	INFO	Stopped listening on port 54273
+console.error: (new Error("SharedDataMap: in shutdown", "resource://nimbus/lib/SharedDataMap.sys.mjs", 184))
+console.error: "Error in processing browser-idle-startup for QuickSuggest.init"
+console.error: (new Error("SharedDataMap: in shutdown", "resource://nimbus/lib/SharedDataMap.sys.mjs", 184))
+console.error: (new Error("SharedDataMap: in shutdown", "resource://nimbus/lib/SharedDataMap.sys.mjs", 184))
+JavaScript error: resource://nimbus/lib/SharedDataMap.sys.mjs, line 184: Error: SharedDataMap: in shutdown
+JavaScript error: resource://nimbus/lib/SharedDataMap.sys.mjs, line 184: Error: SharedDataMap: in shutdown
+console.error: NimbusMigrations: 
+  applyMigrations: error running migration 2 (import-enrollments-to-sql): Error: SharedDataMap: in shutdown
+console.error: ExperimentAPI: 
+  Failed to initialize ExperimentManager:
+  Message: Error: SharedDataMap: in shutdown
+  Stack:
+    _checkIfShutdownStarted@resource://nimbus/lib/SharedDataMap.sys.mjs:184:34
+SharedDataMap/this._shutdownBlocker@resource://nimbus/lib/SharedDataMap.sys.mjs:29:14
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:773:23
+trigger@resource://gre/modules/AsyncShutdown.sys.mjs:811:11
+_wait@resource://gre/modules/AsyncShutdown.sys.mjs:941:15
+wait@resource://gre/modules/AsyncShutdown.sys.mjs:922:34
+observe@resource://gre/modules/AsyncShutdown.sys.mjs:573:10
+quit@chrome://remote/content/shared/Browser.sys.mjs:102:22
+quit@chrome://remote/content/marionette/driver.sys.mjs:3096:44
+dispatch@chrome://remote/content/marionette/server.sys.mjs:323:49
+execute@chrome://remote/content/marionette/server.sys.mjs:295:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:268:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:269:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:493:20
+
+JavaScript error: resource://gre/modules/UpdateService.sys.mjs, line 5647: 
+console.error: (new Error("Polling for changes failed: .", "resource://services-settings/remote-settings.sys.mjs", 490))
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }

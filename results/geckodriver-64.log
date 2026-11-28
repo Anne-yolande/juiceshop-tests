@@ -1,0 +1,31 @@
+1795822888734	geckodriver	INFO	Listening on 127.0.0.1:56857
+1795822891797	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileO9zxjg"
+Dynamically enable window occlusion 0
+1795822892648	Marionette	INFO	Marionette enabled
+1795822892899	Marionette	INFO	Listening on port 56864
+WebDriver BiDi listening on ws://127.0.0.1:56865
+Read port: 56864
+1795822893623	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+1795822907937	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822908153	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795822911408	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822911629	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822911839	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822912047	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822912255	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822912463	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795822912712	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+1795822912951	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1795822913205	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795822913954	Marionette	INFO	Stopped listening on port 56864
+console.warn: AboutNewTabResourceMapping: "updateAddonStateDeferredTask cancelled on application shutdown"

@@ -1,0 +1,29 @@
+1795814449172	geckodriver	INFO	Listening on 127.0.0.1:54006
+1795814452256	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "0" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Anne\\AppData\\Local\\Temp\\rust_mozprofileGFwHWU"
+Dynamically enable window occlusion 0
+1795814453161	Marionette	INFO	Marionette enabled
+1795814453454	Marionette	INFO	Listening on port 54013
+WebDriver BiDi listening on ws://127.0.0.1:54014
+Read port: 54013
+Read port: 54013
+1795814455759	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1-]: Failed to create a D3D11 content device: 0x887a0004
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+[ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Erreur non spécifiée" }
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://localhost:3000."
+1795814477107	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814477314	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814477521	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814477737	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814477967	RemoteAgent	WARN	PollPromise timed out after 0 ms
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+1795814480844	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814481241	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814481448	RemoteAgent	WARN	PollPromise timed out after 0 ms
+1795814481679	Marionette	INFO	Stopped listening on port 54013
+console.warn: AboutNewTabResourceMapping: "updateAddonStateDeferredTask cancelled on application shutdown"
