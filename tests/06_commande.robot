@@ -8,7 +8,7 @@ TC-CMD-01 Commande complète de bout en bout
     Se Connecter
     Ajouter Produit Pour Commande
     Go To    ${URL}/#/basket
-    Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
+    Wait Until Element Is Visible    id:checkoutButton    15s
     Click Button    id:checkoutButton
     Wait Until Location Contains    address    15s
     # Sélectionner une adresse ou en créer une si nécessaire.
@@ -29,7 +29,7 @@ TC-CMD-01 Commande complète de bout en bout
 TC-CMD-02 Impossible de poursuivre sans adresse
     Se Connecter
     Go To    ${URL}/#/basket
-    Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
+    Wait Until Element Is Visible    id:checkoutButton    15s
     Click Button    id:checkoutButton
     Wait Until Location Contains    address    15s
     ${etat}=    Run Keyword And Return Status
@@ -86,7 +86,7 @@ Ajouter Produit Pour Commande
 
 Aller Jusqu'au Paiement
     Go To    ${URL}/#/basket
-    Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
+    Wait Until Element Is Visible    id:checkoutButton    15s
     Click Button     id:checkoutButton
     Wait Until Location Contains    address    15s
     Wait Until Element Is Visible    css:mat-radio-button    15s
@@ -98,7 +98,7 @@ Aller Jusqu'au Paiement
 
 Aller Jusqu'à La Livraison
     Go To    ${URL}/#/basket
-    Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
+    Wait Until Element Is Visible    id:checkoutButton    15s
     Click Button    id:checkoutButton
     Wait Until Element Is Visible    css:mat-radio-button    15s
     Click Element    xpath:(//mat-radio-button)[1]

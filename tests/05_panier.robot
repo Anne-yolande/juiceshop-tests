@@ -20,8 +20,7 @@ TC-PAN-02 Augmentation de la quantité
     Ouvrir Panier
     Wait Until Element Is Visible    css:mat-row    15s
     Click Element    xpath:(//mat-row//mat-cell[contains(@class,'quantity')]//button)[2]
-    Wait Until Element Is Visible    xpath://mat-row//*[contains(text(),'2')]    10s
-
+    Wait Until Element Contains    css:mat-cell.mat-column-quantity    2    10s
 TC-PAN-03 Diminution à la quantité minimale
     Se Connecter
     Ajouter Premier Produit
@@ -59,9 +58,9 @@ TC-PAN-06 Suppression d'un produit du panier
     Ajouter Premier Produit
     Ajouter Deuxieme Produit
     Ouvrir Panier
-    Wait Until Element Is Visible    css:mat-row    15s
+    Wait Until Element Is Visible    css:mat-row mat-cell.mat-column-remove button
     Click Element    xpath:(//mat-row//button[contains(@aria-label,'Delete') or contains(@aria-label,'Remove')])[1]
-    Wait Until Element Is Visible    css:mat-row    10s
+    Wait Until Element Is Visible    css:mat-row mat-cell.mat-column-remove button
 
 TC-PAN-07 Conservation du panier après reconnexion
     Se Connecter
