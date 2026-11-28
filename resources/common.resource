@@ -32,12 +32,20 @@ Se Connecter
     Click Button    id:loginButton
     Wait Until Location Does Not Contain    /login    10s
 
+
 Choisir Question Securite
     Wait Until Element Is Visible    id:securityQuestionControl    15s
-    Scroll Element Into View    id:securityQuestionControl
+    Capture Page Screenshot
+    ${html}=    Execute Javascript
+    ...    return document.getElementById('securityQuestionControl').outerHTML
+    Log To Console    ELEMENT QUESTION : ${html}
     Click Element    id:securityQuestionControl
-    Wait Until Element Is Visible    css:.cdk-overlay-container mat-option    15s
-    Click Element    xpath:(//div[contains(@class,'cdk-overlay-container')]//mat-option)[1]
+    Sleep    2s
+    ${overlay}=    Execute Javascript
+    ...    return document.querySelector('.cdk-overlay-container')?.innerHTML
+    Log To Console    CONTENU OVERLAY : ${overlay}
+    Capture Page Screenshot
+
 
 Cliquer Sans Blocage
     [Arguments]    ${id}
