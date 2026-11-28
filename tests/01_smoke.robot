@@ -1,6 +1,7 @@
 *** Settings ***
 Resource         ../resources/common.resource
-Test Teardown    Close Browser
+Test Teardown    Close All Browsers
+
 
 *** Test Cases ***
 TC-AUT-02 Inscription avec informations valides

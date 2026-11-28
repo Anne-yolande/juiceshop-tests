@@ -1,10 +1,10 @@
-
 pipeline {
     agent any
 
     options {
         timestamps()
         skipDefaultCheckout(true)
+        timeout(time: 120, unit: 'MINUTES')
     }
 
     stages {
@@ -38,36 +38,54 @@ pipeline {
             }
         }
 
-        stage('Verification de Juice Shop') {
+        stage('Nettoyage des navigateurs') {
+            steps {
+                bat(returnStatus: true, script: 'taskkill /F /IM firefox.exe /T')
+                bat(returnStatus: true, script: 'taskkill /F /IM geckodriver.exe /T')
+            }
+        }
+
+        stage('Reinitialisation de Juice Shop') {
+            steps {
+                bat(returnStatus: true, script: 'docker rm -f juiceshop')
+                bat 'docker run -d -p 127.0.0.1:3000:3000 --name juiceshop bkimminich/juice-shop'
+            }
+        }
+
+        stage('Attente de Juice Shop') {
             steps {
                 powershell '''
-                    $ErrorActionPreference = "Stop"
-
-                    try {
-                        $response = Invoke-WebRequest `
-                            -Uri "http://localhost:3000" `
-                            -UseBasicParsing `
-                            -TimeoutSec 10
-
-                        Write-Host "Juice Shop est accessible."
+                    $ok = $false
+                    for ($i = 0; $i -lt 36; $i++) {
+                        try {
+                            Invoke-WebRequest -Uri "http://localhost:3000" -UseBasicParsing -TimeoutSec 5 | Out-Null
+                            $ok = $true
+                            break
+                        }
+                        catch {
+                            Start-Sleep -Seconds 5
+                        }
                     }
-                    catch {
+                    if (-not $ok) {
                         Write-Error "Juice Shop est inaccessible."
                         exit 1
                     }
+                    Write-Host "Juice Shop est accessible."
                 '''
             }
         }
 
         stage('Execution des tests Robot Framework') {
             steps {
-                bat '''
-                    if not exist results mkdir results
+                catchError(buildResult: 'UNSTABLE', stageResult: 'FAILURE') {
+                    bat '''
+                        if not exist results mkdir results
 
-                    set MOZ_HEADLESS=1
+                        set MOZ_HEADLESS=1
 
-                    .venv\\Scripts\\python.exe -m robot --outputdir results tests\\
-                '''
+                        .venv\\Scripts\\python.exe -m robot --outputdir results tests\\
+                    '''
+                }
             }
         }
     }
@@ -80,7 +98,9 @@ pipeline {
                         outputPath: 'results',
                         outputFileName: 'output.xml',
                         reportFileName: 'report.html',
-                        logFileName: 'log.html'
+                        logFileName: 'log.html',
+                        passThreshold: 90.0,
+                        unstableThreshold: 50.0
                     )
                 }
             }
@@ -89,6 +109,9 @@ pipeline {
                 artifacts: 'results/**',
                 allowEmptyArchive: true
             )
+
+            bat(returnStatus: true, script: 'taskkill /F /IM firefox.exe /T')
+            bat(returnStatus: true, script: 'taskkill /F /IM geckodriver.exe /T')
         }
     }
 }

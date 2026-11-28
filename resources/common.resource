@@ -16,6 +16,7 @@ Ouvrir Juice Shop
     Call Method    ${options}    add_argument    -headless
     Open Browser    ${URL}/#/${chemin}    ${BROWSER}    options=${options}
     Maximize Browser Window
+    Set Window Size    1920    1080
     Fermer Les Bannieres
 
 
@@ -32,19 +33,12 @@ Se Connecter
     Click Button    id:loginButton
     Wait Until Location Does Not Contain    /login    10s
 
-
 Choisir Question Securite
-    Wait Until Element Is Visible    id:securityQuestionControl    15s
-    Capture Page Screenshot
-    ${html}=    Execute Javascript
-    ...    return document.getElementById('securityQuestionControl').outerHTML
-    Log To Console    ELEMENT QUESTION : ${html}
-    Click Element    id:securityQuestionControl
-    Sleep    2s
-    ${overlay}=    Execute Javascript
-    ...    return document.querySelector('.cdk-overlay-container')?.innerHTML
-    Log To Console    CONTENU OVERLAY : ${overlay}
-    Capture Page Screenshot
+    Wait Until Element Is Visible    id:securityQuestionControl    10s
+    Set Focus To Element    id:securityQuestionControl
+    Press Keys    None    ENTER
+    Wait Until Element Is Visible    css:mat-option    10s
+    Execute Javascript    document.querySelector('mat-option').click()
 
 
 Cliquer Sans Blocage

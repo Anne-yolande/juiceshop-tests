@@ -1,6 +1,6 @@
 *** Settings ***
 Resource         ../resources/common.resource
-Test Teardown    Close Browser
+Test Teardown    Close All Browsers
 
 *** Test Cases ***
 TC-PRD-02 Recherche avec un mot present

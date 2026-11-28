@@ -1,7 +1,6 @@
 
 *** Settings ***
 Resource    ../resources/common.resource
-Library     SeleniumLibrary
 
 *** Test Cases ***
 

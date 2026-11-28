@@ -1,7 +1,6 @@
 
 *** Settings ***
 Resource    ../resources/common.resource
-Library     SeleniumLibrary
 Library     RequestsLibrary
 Library     Collections
 
@@ -20,7 +19,7 @@ TC-PAN-02 Augmentation de la quantité
     Ajouter Premier Produit
     Ouvrir Panier
     Wait Until Element Is Visible    css:mat-row    15s
-    Click Element    xpath:(//mat-row//button[contains(@aria-label,'Increase') or contains(@aria-label,'Add one')])[1]
+    Click Element    xpath:(//mat-row//mat-cell[contains(@class,'quantity')]//button)[2]
     Wait Until Element Is Visible    xpath://mat-row//*[contains(text(),'2')]    10s
 
 TC-PAN-03 Diminution à la quantité minimale
@@ -28,7 +27,7 @@ TC-PAN-03 Diminution à la quantité minimale
     Ajouter Premier Produit
     Ouvrir Panier
     Wait Until Element Is Visible    css:mat-row    15s
-    Click Element    xpath:(//mat-row//button[contains(@aria-label,'Decrease') or contains(@aria-label,'Remove one')])[1]
+    Click Element   xpath:(//mat-row//mat-cell[contains(@class,'quantity')]//button)[1]
     ${quantite}=    Get Text    xpath:(//mat-row)[1]
     Should Not Contain    ${quantite}    -1
 

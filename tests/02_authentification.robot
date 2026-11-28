@@ -1,6 +1,6 @@
 *** Settings ***
 Resource         ../resources/common.resource
-Test Teardown    Close Browser
+Test Teardown    Close All Browsers
 
 *** Test Cases ***
 TC-AUT-03 Connexion refusee avec mauvais mot de passe

@@ -1,7 +1,6 @@
 
 *** Settings ***
 Resource    ../resources/common.resource
-Library     SeleniumLibrary
 
 *** Test Cases ***
 
@@ -10,7 +9,7 @@ TC-CMD-01 Commande complète de bout en bout
     Ajouter Produit Pour Commande
     Go To    ${URL}/#/basket
     Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
-    Click Button    css:button[aria-label="Proceed to checkout"]
+    Click Button    id:checkoutButton
     Wait Until Location Contains    address    15s
     # Sélectionner une adresse ou en créer une si nécessaire.
     # Les champs d'adresse sont à adapter au formulaire réellement affiché.
@@ -31,7 +30,7 @@ TC-CMD-02 Impossible de poursuivre sans adresse
     Se Connecter
     Go To    ${URL}/#/basket
     Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
-    Click Button    css:button[aria-label="Proceed to checkout"]
+    Click Button    id:checkoutButton
     Wait Until Location Contains    address    15s
     ${etat}=    Run Keyword And Return Status
     ...    Wait Until Element Is Enabled    xpath://button[contains(.,'Continue')]    5s
@@ -88,7 +87,7 @@ Ajouter Produit Pour Commande
 Aller Jusqu'au Paiement
     Go To    ${URL}/#/basket
     Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
-    Click Button    css:button[aria-label="Proceed to checkout"]
+    Click Button     id:checkoutButton
     Wait Until Location Contains    address    15s
     Wait Until Element Is Visible    css:mat-radio-button    15s
     Click Element    xpath:(//mat-radio-button)[1]
@@ -100,7 +99,7 @@ Aller Jusqu'au Paiement
 Aller Jusqu'à La Livraison
     Go To    ${URL}/#/basket
     Wait Until Element Is Visible    css:button[aria-label="Proceed to checkout"]    15s
-    Click Button    css:button[aria-label="Proceed to checkout"]
+    Click Button    id:checkoutButton
     Wait Until Element Is Visible    css:mat-radio-button    15s
     Click Element    xpath:(//mat-radio-button)[1]
     Click Button    xpath://button[contains(.,'Continue')]
