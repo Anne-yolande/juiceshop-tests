@@ -9,11 +9,15 @@ ${PASSWORD}    Test@12345
 ${REPONSE}     Bleu
 
 *** Keywords ***
+
 Ouvrir Juice Shop
     [Arguments]    ${chemin}=
-    Open Browser    ${URL}/#/${chemin}    ${BROWSER}
+    ${options}=    Evaluate    __import__('selenium.webdriver', fromlist=['FirefoxOptions']).FirefoxOptions()
+    Call Method    ${options}    add_argument    -headless
+    Open Browser    ${URL}/#/${chemin}    ${BROWSER}    options=${options}
     Maximize Browser Window
     Fermer Les Bannieres
+
 
 Fermer Les Bannieres
     ${ok}=    Run Keyword And Return Status    Wait Until Element Is Visible    css:button[aria-label="Close Welcome Banner"]    10s
